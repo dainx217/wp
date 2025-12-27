@@ -1,0 +1,14 @@
+/*
+Theme Name: DaiNguyen
+Theme URI: https://example.com/dainguyen
+Author: MBS
+Author URI: https://example.com
+Description: Block Theme scaffold converted from static HTML template in themes/html.
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: dainguyen
+Tags: block-patterns, full-site-editing
+*/
+
+/* Minimal base to avoid flash of unstyled content */
+body { margin: 0; }

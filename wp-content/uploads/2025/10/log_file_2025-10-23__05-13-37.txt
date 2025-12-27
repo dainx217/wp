@@ -1,0 +1,37 @@
+
+---Downloaded files---
+The import files for: Dainguyen Demo were successfully downloaded!
+Initial max execution time = 5000
+Files info:
+Site URL = http://localhost/wp
+Data file = C:\xampp\htdocs\wp/wp-content/themes/dainguyen/demo/content.xml
+Widget file = C:\xampp\htdocs\wp/wp-content/themes/dainguyen/demo/widgets.wie
+Customizer file = C:\xampp\htdocs\wp/wp-content/themes/dainguyen/demo/customizer.dat
+Redux files:
+not defined!
+
+---Importing widgets---
+Footer Column 1 : 
+
+Hình ảnh - No Title - Imported
+DaiNguyen: Contact Box - No Title - Imported
+DaiNguyen: Social (Style 1) - No Title - Imported
+
+Project Sidebar : 
+
+DaiNguyen: Project Categories - All project - Imported
+DaiNguyen: Contact Box 2 - Let’s Contact with us - Imported
+
+Blog Sidebar : 
+
+DaiNguyen: Sidebar About - Amalia elha - Imported
+DaiNguyen: Blog Categories - category - Imported
+DaiNguyen: Recent Posts (Sidebar) - Recent Posts - Imported
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+

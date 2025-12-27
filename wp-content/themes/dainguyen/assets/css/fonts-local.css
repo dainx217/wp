@@ -1,0 +1,18 @@
+/* Local Roboto font faces (VN-friendly) */
+/* Place files at: assets/fonts/roboto/Roboto-400.woff2 and Roboto-700.woff2 */
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../fonts/roboto/Roboto-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../fonts/roboto/Roboto-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
